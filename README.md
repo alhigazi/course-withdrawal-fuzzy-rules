@@ -49,17 +49,27 @@ Python 3 with numpy, pandas, scikit-learn, matplotlib and openpyxl.
 - **Unique-pattern weighting:** each record is weighted 1 / (frequency of its exact specialization-subject-label pattern).
 - **Seeds:** base seed 20260805; allocation r uses seed 20260805 + 1000 r (inner folds: +1).
 
+## Supplementary files
+
+Both files contain aggregated values only; no record-level data are included.
+
+- [`supplementary/Supplementary_File_S1.xlsx`](supplementary/Supplementary_File_S1.xlsx): aggregated results and reproducibility information (data dictionary, label and context summaries, rule profiles, cross-validation, LOCO, uncertainty and configuration summaries).
+- [`supplementary/Supplementary_File_S2.xlsx`](supplementary/Supplementary_File_S2.xlsx): score-level ablation, fold-allocation sensitivity, reliability-constant sensitivity and per-label support results.
+
 ## Result files
 
-`tables.py` writes the following files to `results/`:
+`tables.py` writes the following files to [`results/`](results/). The committed files were produced by the run
+order above; their values agree with the corresponding sheets of Supplementary File S2.
 
-- `A_repeated_cv_means.csv`
-- `B_paired_deltas.csv`
-- `C_reliability_label_flips.csv`
-- `D_loco.csv`
-- `E_lambda_sensitivity.csv`
-- `F_per_allocation_results.csv`
-- `G_per_label_AP_AUC.csv`
+| File | Content | Sheet in S2 |
+|---|---|---|
+| `A_repeated_cv_means.csv` | Mean (SD) of each score over the 20 fold allocations | S2.1 |
+| `B_paired_deltas.csv` | Change in each score when a component is added, across the 20 allocations | S2.2 |
+| `C_reliability_label_flips.csv` | Label decisions changed by the reliability adjustment in each allocation | S2.6 |
+| `D_loco.csv` | Leave-one-context-out scores | S2.3 |
+| `E_lambda_sensitivity.csv` | Sensitivity to lambda (1, 5, 20, 50, 100, 200) on the primary allocation | S2.7 (per allocation) |
+| `F_per_allocation_results.csv` | Scores for each fold allocation | S2.4 |
+| `G_per_label_AP_AUC.csv` | Per-label AP and ROC-AUC of V1, V3 and V4 on the primary allocation | S2.8 (pooled over 20 allocations) |
 
 ## Contact
 
