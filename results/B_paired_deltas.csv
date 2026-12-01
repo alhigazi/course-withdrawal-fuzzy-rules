@@ -1,0 +1,61 @@
+weighting,step,metric,mean_delta,min_delta,max_delta,improved_in,worsened_in,unchanged_in
+record,+ fuzzy membership (V2-V1),Log-loss,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Brier score,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),ECE (10 bins),0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Top-1 accuracy,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Top-2 accuracy,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Top-3 accuracy,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Mean rank of true reasons,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Micro-AP,0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Micro-F1 (labels),0.0,0.0,0.0,0,0,20
+record,+ fuzzy membership (V2-V1),Subset accuracy (labels),0.0,0.0,0.0,0,0,20
+record,+ reliability (V3-V2),Log-loss,0.0001679240067648913,-0.0008795537064226755,0.0027613701197812812,10,10,0
+record,+ reliability (V3-V2),Brier score,-0.00011350755330603556,-0.0006712544515732471,0.0011655076503118492,16,4,0
+record,+ reliability (V3-V2),ECE (10 bins),0.001191928855372923,-0.004681385088706191,0.005584017726438531,5,15,0
+record,+ reliability (V3-V2),Top-1 accuracy,-0.004646770903035113,-0.04173913043478261,0.0,0,4,16
+record,+ reliability (V3-V2),Top-2 accuracy,-0.002030247051798784,-0.020346320346320446,0.0,0,2,18
+record,+ reliability (V3-V2),Top-3 accuracy,5.767552063851155e-06,-0.0001371742112482588,0.0002525252525252819,1,1,18
+record,+ reliability (V3-V2),Mean rank of true reasons,0.0046137405852005875,-0.0009050567919863806,0.021041494461894406,6,10,4
+record,+ reliability (V3-V2),Micro-AP,-0.00136804824180482,-0.006277758631705432,0.0010158338094962138,2,18,0
+record,+ reliability (V3-V2),Micro-F1 (labels),0.0008494047917212699,-0.020199528148534318,0.02487974832509554,7,6,7
+record,+ reliability (V3-V2),Subset accuracy (labels),0.00258814203001721,-0.08692358366271402,0.08640000000000003,7,6,7
+record,+ universal component (V4-V3),Log-loss,0.268517625151377,0.2359716111361651,0.303933968804466,0,20,0
+record,+ universal component (V4-V3),Brier score,0.10332042175503475,0.08802657224886698,0.12118304529755342,0,20,0
+record,+ universal component (V4-V3),ECE (10 bins),0.1985963457053782,0.178347721648635,0.21243517886421942,0,20,0
+record,+ universal component (V4-V3),Top-1 accuracy,0.0,0.0,0.0,0,0,20
+record,+ universal component (V4-V3),Top-2 accuracy,0.0,0.0,0.0,0,0,20
+record,+ universal component (V4-V3),Top-3 accuracy,0.0,0.0,0.0,0,0,20
+record,+ universal component (V4-V3),Mean rank of true reasons,0.0,0.0,0.0,0,0,20
+record,+ universal component (V4-V3),Micro-AP,-0.006051139838153352,-0.038028734134697206,0.0031494616724505597,4,16,0
+record,+ universal component (V4-V3),Micro-F1 (labels),0.0,0.0,0.0,0,0,20
+record,+ universal component (V4-V3),Subset accuracy (labels),0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Log-loss,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Brier score,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),ECE (10 bins),0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Top-1 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Top-2 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Top-3 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Mean rank of true reasons,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Micro-AP,0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Micro-F1 (labels),0.0,0.0,0.0,0,0,20
+unique,+ fuzzy membership (V2-V1),Subset accuracy (labels),0.0,0.0,0.0,0,0,20
+unique,+ reliability (V3-V2),Log-loss,-0.0010521648603569217,-0.002503081108970573,0.00056820259763396,19,1,0
+unique,+ reliability (V3-V2),Brier score,-2.3883399681656757e-05,-0.00031358064666064944,0.0006189053840910813,13,7,0
+unique,+ reliability (V3-V2),ECE (10 bins),0.0016259741113932413,-0.003472232628099925,0.008101251814006588,7,13,0
+unique,+ reliability (V3-V2),Top-1 accuracy,-0.0034978991596638755,-0.028571428571428692,0.0,0,4,16
+unique,+ reliability (V3-V2),Top-2 accuracy,-0.0006458333333333344,-0.00666666666666671,0.0,0,2,18
+unique,+ reliability (V3-V2),Top-3 accuracy,6.556245686680783e-05,-0.0015873015873015817,0.0028985507246377384,1,1,18
+unique,+ reliability (V3-V2),Mean rank of true reasons,0.0007924411922040075,-0.0119565217391302,0.01114718614718635,8,7,5
+unique,+ reliability (V3-V2),Micro-AP,0.00017229454288837377,-0.000995830777902662,0.0025383569773744785,7,13,0
+unique,+ reliability (V3-V2),Micro-F1 (labels),0.00021981164200480797,-0.01054403448552177,0.010615494539144454,7,6,7
+unique,+ reliability (V3-V2),Subset accuracy (labels),-0.001540811383842071,-0.02739130434782608,0.010526315789473661,7,6,7
+unique,+ universal component (V4-V3),Log-loss,0.04127498513809671,0.00899949576898873,0.09311754275824274,0,20,0
+unique,+ universal component (V4-V3),Brier score,0.05338775213461934,0.042172018570024256,0.06845259859627016,0,20,0
+unique,+ universal component (V4-V3),ECE (10 bins),0.1018576546472602,0.08160991326020692,0.11984275163199104,0,20,0
+unique,+ universal component (V4-V3),Top-1 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ universal component (V4-V3),Top-2 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ universal component (V4-V3),Top-3 accuracy,0.0,0.0,0.0,0,0,20
+unique,+ universal component (V4-V3),Mean rank of true reasons,0.0,0.0,0.0,0,0,20
+unique,+ universal component (V4-V3),Micro-AP,-0.004679243667767963,-0.015150774619219654,-0.0003075666341442185,0,20,0
+unique,+ universal component (V4-V3),Micro-F1 (labels),0.0,0.0,0.0,0,0,20
+unique,+ universal component (V4-V3),Subset accuracy (labels),0.0,0.0,0.0,0,0,20
