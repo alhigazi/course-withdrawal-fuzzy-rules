@@ -58,18 +58,18 @@ Both files contain aggregated values only; no record-level data are included.
 
 ## Result files
 
-`tables.py` writes the following files to [`results/`](results/). The committed files were produced by the run
+`tables.py` writes the following files to `results/`. The committed files were produced by the run
 order above; their values agree with the corresponding sheets of Supplementary File S2.
 
 | File | Content | Sheet in S2 |
 |---|---|---|
-| `A_repeated_cv_means.csv` | Mean (SD) of each score over the 20 fold allocations | S2.1 |
-| `B_paired_deltas.csv` | Change in each score when a component is added, across the 20 allocations | S2.2 |
-| `C_reliability_label_flips.csv` | Label decisions changed by the reliability adjustment in each allocation | S2.6 |
-| `D_loco.csv` | Leave-one-context-out scores | S2.3 |
-| `E_lambda_sensitivity.csv` | Sensitivity to lambda (1, 5, 20, 50, 100, 200) on the primary allocation | S2.7 (per allocation) |
-| `F_per_allocation_results.csv` | Scores for each fold allocation | S2.4 |
-| `G_per_label_AP_AUC.csv` | Per-label AP and ROC-AUC of V1, V3 and V4 on the primary allocation | S2.8 (pooled over 20 allocations) |
+| [`A_repeated_cv_means.csv`](results/A_repeated_cv_means.csv) | Mean (SD) of each score over the 20 fold allocations | S2.1 |
+| [`B_paired_deltas.csv`](results/B_paired_deltas.csv) | Change in each score when a component is added, across the 20 allocations | S2.2 |
+| [`C_reliability_label_flips.csv`](results/C_reliability_label_flips.csv) | Label decisions changed by the reliability adjustment in each allocation | S2.6 |
+| [`D_loco.csv`](results/D_loco.csv) | Leave-one-context-out scores | S2.3 |
+| [`E_lambda_sensitivity.csv`](results/E_lambda_sensitivity.csv) | Sensitivity to lambda (1, 5, 20, 50, 100, 200) on the primary allocation | S2.7 (per allocation) |
+| [`F_per_allocation_results.csv`](results/F_per_allocation_results.csv) | Scores for each fold allocation | S2.4 |
+| [`G_per_label_AP_AUC.csv`](results/G_per_label_AP_AUC.csv) | Per-label AP and ROC-AUC of V1, V3 and V4 on the primary allocation | S2.8 (pooled over 20 allocations) |
 
 ## Contact
 
