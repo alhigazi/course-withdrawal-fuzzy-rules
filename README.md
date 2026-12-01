@@ -53,8 +53,8 @@ Python 3 with numpy, pandas, scikit-learn, matplotlib and openpyxl.
 
 Both files contain aggregated values only; no record-level data are included.
 
-- [`supplementary/Supplementary_File_S1.xlsx`](supplementary/Supplementary_File_S1.xlsx): aggregated results and reproducibility information (data dictionary, label and context summaries, rule profiles, cross-validation, LOCO, uncertainty and configuration summaries).
-- [`supplementary/Supplementary_File_S2.xlsx`](supplementary/Supplementary_File_S2.xlsx): score-level ablation, fold-allocation sensitivity, reliability-constant sensitivity and per-label support results.
+- [`results/Supplementary_File_S1.xlsx`](results/Supplementary_File_S1.xlsx): aggregated results and reproducibility information (data dictionary, label and context summaries, rule profiles, cross-validation, LOCO, uncertainty and configuration summaries).
+- [`results/Supplementary_File_S2.xlsx`](results/Supplementary_File_S2.xlsx): score-level ablation, fold-allocation sensitivity, reliability-constant sensitivity and per-label support results.
 
 ## Result files
 
